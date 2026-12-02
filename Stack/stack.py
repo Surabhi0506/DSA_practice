@@ -30,6 +30,16 @@ class Stack:
         else:
             ("Top element: ", self.top.data)
 
+    def search(self,key):
+        temp = self.top
+
+        while temp is not None:
+            if temp.data == key:
+                print("Data found: ", key)
+                return
+            temp = temp.next
+        print("Data found")
+        
 #display stack
     def display(self):
         if self.top is None:
